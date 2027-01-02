@@ -2,9 +2,7 @@
 
 Project Overview
   1.The CAN Bus Based Vehicle Dashboard is an embedded systems project developed using three LPC2129 microcontrollers connected through the Controller Area Network (CAN) protocol.
-  
   2.The system demonstrates communication between multiple microcontroller nodes to monitor and control vehicle functions such as windshield wipers and turn indicators.
-  
   3.A 20×4 LCD displays the vehicle status, LEDs indicate left and right turns, and a servo motor simulates the windshield wiper operation.
 
 Objectives
